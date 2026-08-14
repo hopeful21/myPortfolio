@@ -24,11 +24,11 @@ export const projectsData = [
     githubUrl: "https://github.com/hopeful21",
   },
   {
-    title: "Portfolio Website",
-    description: "Professional portfolio website featuring 3D elements and modern animations.",
+    title: "Community Blog",
+    description: "Community blog platform for publishing, browsing, and sharing posts.",
     image: "#",
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Three.js", "Framer Motion"],
-    liveUrl: "/",
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://community-blog-eight.vercel.app/",
     githubUrl: "https://github.com/hopeful21",
   },
   {

@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import aboutPhoto from "../../assets/image.png";
 
 export default function AboutSection() {
   const stats = [
@@ -38,10 +39,10 @@ export default function AboutSection() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden border-2 border-primary/30 p-2 glass">
               <div className="relative w-full h-full rounded-xl overflow-hidden">
                 <Image
-                  src="/image.png"
+                  src={aboutPhoto}
                   alt="Fitrah Maulana"
                   fill
-                  className="object-cover"
+                  className="object-contain"
                   sizes="(max-width: 768px) 256px, 320px"
                 />
               </div>
